@@ -5,4 +5,8 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_xigua.mk
+    $(LOCAL_DIR)/lineage_xigua.mk \
+    $(LOCAL_DIR)/infinity_xigua.mk
+
+COMMON_LUNCH_CHOICES := \
+    infinity_xigua-userdebug
